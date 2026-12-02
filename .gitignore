@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Downloaded ML models (rebuilt via setup_model.py)
+models/
+
+# Sample/user PDFs in Input & Output
+Input/*.pdf
+Output/*.pdf
+
+# Build & Release artifacts
+dist/
+build/
+build_cache/
+*.tar.gz
+*.zip
+Manuale_IT.pdf
+Manual_EN.pdf
+
+# Orchestrator / IDE
+.orchestrator/
+.agents/
+dashboard.html
+orchestrator.py
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
